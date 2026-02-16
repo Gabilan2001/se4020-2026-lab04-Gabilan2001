@@ -8,7 +8,7 @@
 ## Exercise 0:
 
 1. Login to your GitHub account
-2. Run the following link to create Lab03 to your Github account https://classroom.github.com/a/hOUyaGEV
+2. Run the following link to create Lab03 to your Github account https://classroom.github.com/a/y8eLu6C8
 3. You have to do the exercises given in the repository and commit and push your solutions into it.
 
 ## Exercise 1:
